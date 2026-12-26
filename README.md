@@ -4,7 +4,7 @@
 
 
 <div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Felipecordeiiro&show_icons=true&count_private=true&hide_border=true&title_color=F0FFFF&icon_color=F0FFFF&text_color=CC7A66&bg_color=0d1117" alt="Felipe Cordeiro github stats" /> 
+  <img width="49%" height="195px" src="https://felipe-github-readme-stats.vercel.app/api?username=Felipecordeiiro&show_icons=true&count_private=true&hide_border=true&title_color=F0FFFF&icon_color=F0FFFF&text_color=CC7A66&bg_color=0d1117" alt="Felipe Cordeiro github stats" />
   <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipecordeiiro&layout=compact&hide_border=true&title_color=F0FFFF&text_color=F0FFFF&bg_color=CC7A66" />
 </div>
 
